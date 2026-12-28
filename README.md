@@ -3,10 +3,10 @@
 给 Zotero 左侧收藏夹树加三件事：**置顶**常用收藏夹、**自定义同级顺序**、**隐藏**不常用收藏夹。
 只改变侧边栏的显示顺序和可见性，不修改、不删除任何收藏夹与文献条目；隐藏的收藏夹仍在库里（可在设置页重新显示）。
 
-- 插件 ID：`collectionpins@beare.local`
-- 当前版本：1.1.0
+- 插件 ID：`collectionpins@neosli.github.io`
+- 当前版本：1.1.1
 - 实测环境：Zotero 10.0.11（Windows）；manifest 声明兼容 7.0.9.999 – 11.0.*
-- 安装包：从 [Releases](../../releases/latest) 下载 `zotero-collection-pins.xpi`
+- 安装包：从 [Releases](https://github.com/NeosLi/zotero-collection-pins/releases/latest) 下载 `zotero-collection-pins.xpi`
 - 许可：[MIT](LICENSE)
 
 ## 功能
@@ -20,7 +20,9 @@
 
 1. 打开 Zotero → 菜单「工具」→「插件」→ 右上角齿轮 →「Install Plugin From File…」
 2. 选择下载到的 `zotero-collection-pins.xpi`
-3. 安装后重启一次 Zotero 生效。也可直接把 xpi 复制到 Zotero 配置目录的 `extensions\collectionpins@beare.local.xpi`。
+3. 安装完成即生效；如侧边栏没有立刻变化，重启一次 Zotero。请通过插件管理器安装或更新，不要只把 xpi 复制进 `extensions` 目录（Zotero 10 需要插件管理器注册新 ID）。
+
+> 从旧版（ID 为 `collectionpins@beare.local`）切换：先在插件管理器里用上面的方式安装本包，再把列表里那条没有图标的旧「收藏夹置顶与隐藏」移除即可；置顶/排序/隐藏设置按 `extensions.collectionpins.*` 保存，不会丢失。
 
 > 首次安装会写入一次默认值（仅当库中存在对应 key 时）：置顶 `PHA`、`发酵技术`，隐藏 `EndNote旧库恢复`。默认值不存在对应收藏夹时无副作用，可在设置页里随意改。
 
@@ -43,6 +45,7 @@
 | 文件 | 作用 |
 | --- | --- |
 | `manifest.json` | Zotero 7+ 插件清单 |
+| `update.json` | 自动更新清单（`update_url` 指向 GitHub 上的该文件） |
 | `bootstrap.js` | 入口：启动时加载主脚本、给每个主窗口挂接 |
 | `collectionpins.js` | 全部逻辑：偏好读写、置顶/顺序排序、隐藏过滤、树刷新、菜单（拦截树行 `getChildren` 与 `_addSortedRow`） |
 | `preferences.xhtml` / `preferences.js` / `pane.css` | 设置页界面 |
@@ -68,5 +71,6 @@ Copy-Item $tmp (Join-Path $dir "zotero-collection-pins.xpi") -Force
 
 ## 版本
 
+- **1.1.1** — 插件 ID 改为 `collectionpins@neosli.github.io`（作者 NeosLi），并补回 `homepage_url` 与 `update_url`（自动更新走仓库根目录的 `update.json`）。从旧版（`collectionpins@beare.local`）切换：先安装本包，再移除插件列表里旧的同名条目；偏好设置按 `extensions.collectionpins.*` 存储，不会丢失。
 - **1.1.0** — 未置顶收藏夹也支持用 ↑/↓ 自定义同级顺序；三个偏好项 `.pins` / `.hidden` / `.order`。
 - **1.0.0** — 置顶收藏夹、调整置顶顺序、隐藏收藏夹。

@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "collectionpins@neosli.github.io": {
+      "updates": [
+        {
+          "version": "1.1.1",
+          "update_link": "https://github.com/NeosLi/zotero-collection-pins/releases/download/v1.1.1/zotero-collection-pins.xpi",
+          "update_hash": "sha256:8f7c83161805936d739b1cd40bc850ca96638d87f6d48906dca2f13d649e57ba"
+        }
+      ]
+    }
+  }
+}
