@@ -1,0 +1,18 @@
+{
+  "manifest_version": 2,
+  "name": "收藏夹置顶与隐藏",
+  "version": "1.1.0",
+  "description": "置顶常用收藏夹并调整置顶顺序，隐藏不常用收藏夹；只改变侧边栏显示顺序，不删除任何分类或条目。",
+  "author": "beare",
+  "icons": {
+    "48": "icon.png",
+    "96": "icon.png"
+  },
+  "applications": {
+    "zotero": {
+      "id": "collectionpins@beare.local",
+      "strict_min_version": "7.0.9.999",
+      "strict_max_version": "11.0.*"
+    }
+  }
+}

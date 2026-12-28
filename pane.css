@@ -1,0 +1,156 @@
+/* Collection Pins - preferences pane styles */
+
+#collectionpins-pane {
+  min-height: 320px;
+}
+
+.collectionpins-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+  padding: 2px 0 12px 0;
+  max-width: 760px;
+}
+
+.collectionpins-desc {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.collectionpins-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.collectionpins-summary {
+  flex: 1;
+  opacity: 0.75;
+}
+
+.collectionpins-btn {
+  font: inherit;
+  font-size: 12px;
+  padding: 2px 9px;
+  border-radius: 5px;
+  border: 1px solid rgba(128, 128, 128, 0.45);
+  background: rgba(128, 128, 128, 0.08);
+  color: inherit;
+  cursor: pointer;
+}
+
+.collectionpins-btn:hover:not(:disabled) {
+  background: rgba(128, 128, 128, 0.2);
+}
+
+.collectionpins-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.collectionpins-btn.collectionpins-move {
+  min-width: 22px;
+  padding: 1px 4px;
+}
+
+.collectionpins-list {
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.collectionpins-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.16);
+}
+
+.collectionpins-row:last-child {
+  border-bottom: none;
+}
+
+.collectionpins-row:nth-child(even) {
+  background: rgba(128, 128, 128, 0.05);
+}
+
+.collectionpins-row.is-hidden .collectionpins-name {
+  opacity: 0.45;
+  text-decoration: line-through;
+}
+
+.collectionpins-badge {
+  flex: none;
+  width: 40px;
+  font-size: 11px;
+  text-align: center;
+  border-radius: 8px;
+  padding: 0 4px;
+  background: rgba(47, 111, 235, 0.16);
+  color: inherit;
+  white-space: nowrap;
+}
+
+.collectionpins-badge.is-empty {
+  visibility: hidden;
+}
+
+.collectionpins-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.collectionpins-tag {
+  flex: none;
+  font-size: 11px;
+  padding: 0 5px;
+  border-radius: 6px;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  opacity: 0.7;
+}
+
+.collectionpins-check {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+  font-size: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.collectionpins-move-group {
+  flex: none;
+  display: inline-flex;
+  gap: 3px;
+}
+
+.collectionpins-empty {
+  padding: 18px 12px;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.collectionpins-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.collectionpins-hint {
+  opacity: 0.65;
+  font-size: 12px;
+}
+
+.collectionpins-content.is-busy {
+  pointer-events: none;
+  opacity: 0.65;
+}
